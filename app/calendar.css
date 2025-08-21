@@ -1,0 +1,89 @@
+/* ===== Calendar Dark Mode Styling ===== */
+
+/* Container calendar */
+.react-calendar {
+  background-color: #111827; /* bg-gray-900 */
+  border: 1px solid #374151; /* border-gray-700 */
+  border-radius: 0.75rem;
+  padding: 1rem;
+  width: 100%;
+  color: #f3f4f6; /* text-gray-100 */
+  font-family: sans-serif;
+}
+
+/* Navigație (luna/anul) */
+.react-calendar__navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.react-calendar__navigation button {
+  background: none;
+  border: none;
+  color: #f3f4f6;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  transition: background 0.2s;
+}
+
+.react-calendar__navigation button:hover {
+  background: #374151; /* bg-gray-700 */
+}
+
+/* Zilele din luna curentă */
+.react-calendar__month-view__days__day {
+  background: #1f2937; /* bg-gray-800 */
+  border-radius: 0.5rem;
+  padding: 0.75rem 0;
+  margin: 2px;
+  transition: background 0.2s;
+}
+
+.react-calendar__month-view__days__day:hover {
+  background: #374151; /* hover */
+}
+
+/* Zilele din lunile vecine (bugul de la august aici era) */
+.react-calendar__month-view__days__day--neighboringMonth {
+  background: #111827 !important; /* dark background */
+  color: #6b7280 !important;      /* text-gray-500 */
+  opacity: 0.6;
+}
+
+/* Ziua de azi */
+.react-calendar__tile--now {
+  background: #6b7280 !important; /* gray-500 */
+  color: white !important;
+  border-radius: 0.5rem;
+}
+
+/* Zi selectată */
+.react-calendar__tile--active {
+  background: #2563eb !important; /* blue-600 */
+  color: white !important;
+  border-radius: 0.5rem;
+}
+
+/* Weekend */
+.react-calendar__month-view__days__day--weekend {
+  color: #f87171 !important; /* red-400 */
+}
+
+/* Îndepărtează alb de pe tile-uri inactive */
+.react-calendar__tile {
+  background: transparent;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+}
+
+.react-calendar__tile:disabled {
+  background: transparent;
+  color: #4b5563; /* text-gray-600 */
+  cursor: not-allowed;
+}
